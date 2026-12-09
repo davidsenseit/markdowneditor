@@ -10,6 +10,11 @@ I förhandsgranskningen kan du välja typsnitt och textstorlek. För att skapa e
 
 Under **Hjälp** finns en guide och kopierbara exempel för Markdown och Mermaid.
 
+## Verifiering av PDF-export
+
+- **8 december 2026 (UTC), efter [PR #5](https://github.com/davidsenseit/markdowneditor/pull/5):** Offlineeditorn testades i Chromium på Linux. Exportknappen anropade utskrift när typsnitten var klara. I webbläsarens PDF-utskrift behölls textstorleken, EB Garamond bäddades in och svensk text med å, ä och ö gick att söka. I testmiljön var Garamond kopplat till EB Garamond.
+- **Återstår:** Prov i Edge på Windows med Garamond installerat och **Spara som PDF** i utskriftsdialogen.
+
 ## Licens
 
 Editorns egen kod omfattas av [MIT-licensen](LICENSE). Tredjepartslicenser och källkodshänvisningar finns i HTML-filen under **Hjälp → Om och licenser**.
